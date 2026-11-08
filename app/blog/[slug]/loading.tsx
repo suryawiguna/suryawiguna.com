@@ -4,7 +4,7 @@ import { Bar, Pill, Skeleton, Stack } from "components/global/skeleton";
 // the read-next column beside it.
 export default function Loading() {
   return (
-    <div className="m-page-wide">
+    <div className="m-page-wide m-post-wrap">
       <Skeleton>
         {/* Breadcrumb */}
         <div
@@ -88,12 +88,12 @@ export default function Loading() {
           </div>
 
           {/* Read next */}
-          <Stack gap="var(--space-6)" style={{ padding: "var(--space-8) 0" }}>
+          <Stack gap="var(--space-5)" style={{ padding: "var(--space-8) 0" }}>
             <Bar w={80} h="meta" />
-            {[1, 2, 3, 4, 5].map((i) => (
+            {[1, 2, 3].map((i) => (
               <Stack key={i} gap="var(--space-2)">
                 <Bar w={120} h="meta" />
-                <Bar w="90%" h="blockTitle" />
+                <Bar w="90%" h="text" />
               </Stack>
             ))}
             <Bar w={72} h="meta" style={{ marginTop: "var(--space-2)" }} />

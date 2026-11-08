@@ -28,8 +28,9 @@ export default function FullPost({
         <span>{post.title}</span>
       </nav>
 
-      {/* Article on the left, suggested posts in a sticky column on the
-          right. Below 768px the aside drops under the article. */}
+      {/* Article on the left, suggested posts in a narrow sticky column on
+          the right, the pair centred by .m-post-wrap. Below 768px the aside drops
+          under the article. */}
       <div className="m-post-layout">
         <article>
           <header className="m-article-head">

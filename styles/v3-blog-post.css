@@ -3,11 +3,18 @@
    Titles, deks, chips, buttons and fields come from styles/v3.css. */
 
 /* ── Layout ───────────────────────────────────────────────────────────── */
-/* Reading column at the old 720px-column measure, suggested posts in the
-   remaining width. */
+/* Breadcrumb, article, aside and back link share one --post-w block centred
+   in the 1080px canvas, so the reading column is not pushed against the left
+   edge with empty space trailing on the right. */
+.m-post-wrap {
+  max-width: var(--post-w);
+  margin-inline: auto;
+}
+/* Reading column at --measure (the container caps it there), suggested posts
+   in a fixed narrow column. */
 .m-post-layout {
   display: grid;
-  grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) var(--aside-w);
   gap: var(--space-12);
   align-items: start;
 }
@@ -242,7 +249,7 @@
 .m-related-list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-6);
+  gap: var(--space-5);
 }
 /* Date line over title — no box, like the home page's writing list. */
 .m-related-card {
@@ -255,8 +262,14 @@
   font-size: var(--text-sm);
   color: var(--muted);
 }
-/* Size and family come from the shared block-title rule in v3.css. */
+/* A step under the block-title tier: a compact list in a narrow side column,
+   at the 16px floor for post titles. */
 .m-rc-title {
+  font-family: var(--display);
+  font-size: var(--text-base);
+  font-weight: var(--font-medium);
+  line-height: var(--leading-snug);
+  color: var(--ink);
   transition: color var(--transition);
   text-wrap: balance;
 }

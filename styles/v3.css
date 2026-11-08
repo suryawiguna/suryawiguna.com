@@ -32,6 +32,9 @@
   /* ── Layout ─────────────────────────────────────────────────────────── */
   --maxw: 720px;
   --measure: 42rem;          /* blog post column: 720px less its two gutters */
+  --aside-w: 15rem;          /* blog post "Read next" column */
+  /* Article + gap + aside: the post centres itself in the canvas at this width. */
+  --post-w: calc(var(--measure) + var(--space-12) + var(--aside-w));
   --maxw-wide: 1080px;       /* home, portfolio showcase, nav and footer */
   --gutter: 1.5rem;
   --avatar: 76px;           /* /link profile photo */
@@ -734,8 +737,7 @@ a.m-project-link:hover .m-project-arrow {
 .m-sector-name,
 .m-step-title,
 .m-case-title,
-.m-cta-card-title,
-.m-rc-title {
+.m-cta-card-title {
   font-family: var(--display);
   font-size: var(--text-md);
   font-weight: var(--font-semibold);

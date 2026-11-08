@@ -34,8 +34,10 @@ Every route roots itself in `.m-page-wide`, which widens `<main>` to
 `--maxw-wide` (1080px) via `.m-main:has(> .m-page-wide)`. The nav and footer
 are always 1080px, so the left edge never moves between pages. A blog post
 splits that canvas with `.m-post-layout`: the article in a `--measure`
-(42rem) column on the left, and a sticky "Read next" aside on the right that
-drops under the article at 768px.
+(42rem) column on the left, and a sticky "Read next" aside in a `--aside-w`
+(15rem) column on the right that drops under the article at 768px. `.m-post-wrap`
+caps the whole post — breadcrumb included — at `--post-w` and centres it in
+the canvas.
 
 Tailwind is still compiled (`styles/global.css`) but styles almost nothing —
 a spinner in the contact form is all that is left. `@tailwindcss/typography`
@@ -120,12 +122,16 @@ set its at 42px, and `/portfolio` faked one with an `.m-h2` plus an inline
 | **Page title** | `.m-h1` | `--text-3xl` | The one `<h1>` on every route, no exceptions |
 | **Section heading** | `.m-h2` | `--text-2xl` | Every `<h2>` that separates blocks of a page |
 | **Card title** | `.m-project-title`, `.m-bp-title` | `--text-lg` | The title under a project or post image |
-| **Block title** | `.m-offer-title`, `.m-sector-name`, `.m-step-title`, `.m-case-title`, `.m-cta-card-title`, `.m-rc-title`, `.m-foot-block h3` | `--text-md` | Every `<h3>` inside a section |
+| **Block title** | `.m-offer-title`, `.m-sector-name`, `.m-step-title`, `.m-case-title`, `.m-cta-card-title`, `.m-foot-block h3` | `--text-md` | Every `<h3>` inside a section |
 | **Micro-label** | `.m-eyebrow`, `.m-related-h` | `--text-xs` | Uppercase, tracked, muted |
 
 `.m-h1` takes three modifiers: `.m-h1-wide` (24ch, for longer marketing
 headlines), `.m-h1-full` (unbounded, for article titles) and
 `.m-h1-display` (`--text-display`, bold, 20ch — the home headline only).
+
+**Read next titles** (`.m-rc-title`) sit below the tiers on purpose: a
+compact list in the post's narrow side column, at `--text-base` and
+`--font-medium` — the 16px floor for post titles.
 
 **One documented exception.** In-prose headings run one step below their
 page-structural equivalents: `.m-article h2` is `--text-xl`, `.m-article h3`
@@ -200,6 +206,8 @@ instead of floating equidistant between two blocks.
 | `--maxw` | 720px | Content column |
 | `--maxw` | 720px | Fallback `<main>` width for a page without `.m-page-wide` |
 | `--measure` | 42rem | Blog post article column (the old 720px column less its gutters) |
+| `--aside-w` | 15rem | Blog post "Read next" column |
+| `--post-w` | `--measure` + `--space-12` + `--aside-w` (60rem) | `.m-post-wrap` — a blog post, centred in the canvas |
 | `--maxw-wide` | 1080px | Every route (`.m-page-wide`), nav, footer |
 | `--gutter` | 1.5rem | Horizontal page padding |
 | `--avatar` / `--avatar-sm` / `--avatar-xs` | 76px / 44px / 36px | `/link` profile (`.m-profile`) / home masthead / blog byline |
