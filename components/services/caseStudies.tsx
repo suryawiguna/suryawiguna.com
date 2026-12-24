@@ -28,38 +28,6 @@ export default function CaseStudies({
       <div className="m-case-list">
         {items.map((study) => {
           const project = findProject(study.projectTitle);
-          const title = study.anonymousTitle ?? study.projectTitle;
-
-          const head = (
-            <div className="m-case-head">
-              <h3 className="m-case-title">{title}</h3>
-              {project && (
-                <p className="m-project-meta">
-                  {project.categories.join(" · ")}
-                </p>
-              )}
-            </div>
-          );
-          const body = (
-            <dl className="m-case-body">
-              <dt className="m-case-label">The problem</dt>
-              <dd className="m-case-text">{study.problem}</dd>
-              <dt className="m-case-label">What I built</dt>
-              <dd className="m-case-text">{study.built}</dd>
-              <dt className="m-case-label">Where it landed</dt>
-              <dd className="m-case-text">{study.result}</dd>
-            </dl>
-          );
-
-          // No image or link: the title takes the image's column instead.
-          if (study.anonymousTitle) {
-            return (
-              <article key={title} className="m-case">
-                {head}
-                {body}
-              </article>
-            );
-          }
 
           return (
             <article key={study.projectTitle} className="m-case">
@@ -93,8 +61,23 @@ export default function CaseStudies({
                 ))}
 
               <div className="m-case-content">
-                {head}
-                {body}
+                <div className="m-case-head">
+                  <h3 className="m-case-title">{study.projectTitle}</h3>
+                  {project && (
+                    <p className="m-project-meta">
+                      {project.categories.join(" · ")}
+                    </p>
+                  )}
+                </div>
+
+                <dl className="m-case-body">
+                  <dt className="m-case-label">The problem</dt>
+                  <dd className="m-case-text">{study.problem}</dd>
+                  <dt className="m-case-label">What I built</dt>
+                  <dd className="m-case-text">{study.built}</dd>
+                  <dt className="m-case-label">Where it landed</dt>
+                  <dd className="m-case-text">{study.result}</dd>
+                </dl>
 
                 {project?.href && (
                   <Link

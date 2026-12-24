@@ -29,9 +29,6 @@ export type Faq = {
 // content/projects.ts exactly (including the macron in "Vāyu").
 export type CaseStudy = {
   projectTitle: string;
-  // Shown instead of the project's name. The image and live link are dropped
-  // too, since both give the client away.
-  anonymousTitle?: string;
   problem: string;
   built: string;
   result: string;
@@ -127,24 +124,22 @@ export const CASE_STUDIES = {
   title: "A couple of examples",
   items: [
     {
-      projectTitle: "Vāyu",
-      anonymousTitle: "Shopify store for a hair care brand",
+      projectTitle: "Tropical Entertainment Bali",
       problem:
-        "A new hair care brand needed an online store that felt like its own, not like a stock theme.",
+        "A Bali school teaching dance, swimming, yoga and aqua fitness to children and adults needed one site that sends each visitor to the right class.",
       built:
-        "A customised Shopify store, with a short menu and a home page that leads with the product.",
+        "A WordPress site designed in Figma and built with Elementor, with a choose-your-interest entry point and dedicated dance and swim class pages.",
       result:
-        "Shoppers see the main benefits on the home page and can go to the product from the first screen.",
+        "Visitors pick dance, swimming or another programme from the home page and reach the team directly on WhatsApp.",
     },
     {
-      projectTitle: "Stryv - About us",
-      anonymousTitle: "Brand story page on Shopify",
+      projectTitle: "One Line Solutions",
       problem:
-        "A brand had its design system ready in Figma and needed an About page on its Shopify store to match.",
+        "Its many freight services were difficult for potential clients to navigate.",
       built:
-        "A Shopify About page built in PageFly, following the Figma design system.",
+        "A WordPress site organised around individual service pages, with SEO included from the start.",
       result:
-        "The brand story sits inside the store in the brand's own style, and can be edited in a visual page builder.",
+        "Clients can find and share the right service, while the team can update the site themselves.",
     },
   ] satisfies CaseStudy[],
 };
