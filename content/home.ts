@@ -13,7 +13,7 @@ export type HistoryItem = {
 export const homeSeo = {
   title: "Freelance Web Developer Bali | Surya Wiguna",
   description:
-    "Freelance web developer in Bali building fast Shopify and WordPress sites for villas, cafes and small brands. No agency layers. Let's talk.",
+    "Freelance web developer in Bali building fast marketing sites and Shopify stores for villas, cafes and small brands. No agency layers. Let's talk.",
   ogImage: AVATAR.src,
 };
 

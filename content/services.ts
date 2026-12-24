@@ -45,7 +45,7 @@ export const OFFERS = [
     cardBlurb:
       "A focused website that explains your offer and turns visits into enquiries.",
     detail: [
-      "A fast, mobile-friendly site that explains your business and turns visitors into enquiries. I plan the structure, design the pages, build them in Next.js or WordPress, and handle forms and essential SEO.",
+      "A fast, mobile-friendly site that explains your business and turns visitors into enquiries. I plan the structure, design the pages, build them in Next.js, and handle forms and essential SEO.",
     ],
     serviceType: "Web Development",
   },

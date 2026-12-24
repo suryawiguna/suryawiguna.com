@@ -54,8 +54,8 @@ export const NAV_ITEMS = [
 // With the content in code there is nothing to read a date from, so bump the
 // matching entry whenever you meaningfully edit a page.
 export const PAGE_UPDATED = {
-  home: "2026-10-07",
-  services: "2026-10-07",
+  home: "2026-12-24",
+  services: "2026-12-24",
   portfolio: "2026-10-07",
   link: "2026-10-07",
 };
