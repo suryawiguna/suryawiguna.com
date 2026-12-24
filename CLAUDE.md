@@ -35,7 +35,7 @@ Editing site copy means editing these files — there is no CMS entry for them. 
 
 Two flags worth knowing: a project marked `hidden: true` stays in the file but renders nowhere; `featured: true` adds it to the home page's "Client work" grid, which is laid out 2×2 — keep it to four. A history entry marked `current: true` feeds `worksFor` in the home page JSON-LD.
 
-`content/site.ts` `PAGE_UPDATED` supplies the sitemap `lastModified` for `/`, `/services`, `/portfolio`, and `/link` — Storyblok used to provide those dates, so bump the matching entry when you meaningfully edit a page.
+`content/site.ts` `PAGE_UPDATED` supplies the sitemap `lastModified` for `/`, `/services`, and `/portfolio` — Storyblok used to provide those dates, so bump the matching entry when you meaningfully edit a page.
 
 **Blog.** Each post is `content/posts/<slug>.md` — YAML frontmatter plus a Markdown body — and the file name is the URL slug. `lib/posts.ts` reads them at build time and is the only way in: `getAllPosts(limit?)` (newest first, no body — safe to hand to a client component), `getPost(slug)`, and `getImageSizes(post)`, which sizes the cover and body images so they can go through `next/image`.
 
@@ -67,7 +67,7 @@ Publishing is a deploy: add or edit the file, commit, push. The posts were migra
 | `/blog/tag/[tag]` | `getAllPosts()` filtered through `lib/tags.ts`; static params generated at build, `dynamicParams = false` |
 | `/services` | `content/services.ts` |
 | `/portfolio` | `content/projects.ts` |
-| `/link` | `content/links.ts` |
+| `/link` | `content/links.ts`; `noindex`, so it is left out of the sitemap |
 | `/sitemap.xml` | `app/sitemap.ts` — `getAllPosts()` minus `noindex` + `PAGE_UPDATED` + tag archives, built at deploy |
 | `/robots.txt` | `app/robots.ts` |
 | `/feed.xml` | `app/feed.xml/route.ts` — RSS 2.0 of `getAllPosts()` minus `noindex`, built at deploy |
@@ -105,6 +105,8 @@ Every "start a project" button (home hero, `/services` hero and case studies, `/
 The form (client) POSTs JSON to `app/api/contact/route.ts`, which sends the enquiry as a transactional email via Brevo, from and to `hi@suryawiguna.com` with the visitor as reply-to. It uses the server-only `BREVO_API_KEY`; a Brevo key can send mail and read contacts, so it must never be `NEXT_PUBLIC_`. Without the key set, or when Brevo refuses the send, the route returns 500 and the form tells the visitor to email instead. Never 502: Cloudflare fronts the site and replaces an origin 502 with its own HTML page, which hides the message. The `company` field is a honeypot: a filled one gets a silent 200 and no email.
 
 Each enquiry email ends with a `From:` line, such as `From: Homepage - https://suryawiguna.com/`. The form sends a full URL as `ref` at submit time: from the popup, the page the popup opened on; from the inline form, the page the visitor was on before `/services`, else the outside referrer, else `Direct` (`arrivedFrom()` in `components/global/pageTrail.tsx`). The route names it from the path alone — `Homepage`, the nav label, `Blog post`, `Blog tag`, or `External` for another site — and never reads `content/posts`, so a missing file in the function bundle cannot break enquiries. That component is mounted in the root layout and keeps the previous path in `sessionStorage`, because client-side navigation (the nav, `next/link`) never updates `document.referrer`.
+
+A successful send fires the GA4 event `generate_lead` with a `project_type` parameter (`event()` in `lib/ga`). Never add the name, email, or message to it: Google Analytics does not allow personal data.
 
 Delivery depends on `suryawiguna.com` staying authenticated in Brevo (its DKIM records in DNS). The domain's mail is hosted on Zoho, which can silently drop mail claiming to be from the domain when it comes from an unauthenticated sender — the likely reason early test sends got a 2xx from Brevo and never arrived. If enquiries stop showing up, check the Brevo transactional log (delivered / blocked / bounced) and Zoho's quarantine first. Brevo IP restriction must stay off, since serverless hosts rotate egress IPs.
 

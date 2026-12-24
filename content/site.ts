@@ -57,5 +57,4 @@ export const PAGE_UPDATED = {
   home: "2026-12-24",
   services: "2026-12-24",
   portfolio: "2026-10-07",
-  link: "2026-10-07",
 };

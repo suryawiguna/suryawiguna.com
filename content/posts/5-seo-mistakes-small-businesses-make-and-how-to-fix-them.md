@@ -1,8 +1,8 @@
 ---
-title: "5 SEO Mistakes Small Businesses Make (And How to Fix Them)"
-excerpt: "Discover the 5 most common SEO mistakes small businesses make and how to fix them. Improve your rankings, boost local SEO, and optimize your website for better search visibility today!"
+title: "5 Common SEO Mistakes Small Businesses Make (+ Easy Fixes)"
+excerpt: "Is your business hard to find on Google? Check your site for these 5 common SEO mistakes, from local search to slow pages, and fix each with simple steps."
 date: 2025-04-02T13:03:02.231Z
-updated: 2025-04-22T04:58:15.567Z
+updated: 2026-12-24T05:00:00.000Z
 tags: ["SEO"]
 cover: "https://a.storyblok.com/f/169901/1024x1024/fdb5fd9ce4/small-business-seo-mistakes.png"
 ---
@@ -68,4 +68,4 @@ Without tracking your SEO efforts, you won’t know what’s working and what ne
 
 Avoiding these SEO mistakes can significantly improve your online presence and attract more customers. By focusing on local SEO, optimizing your website for speed and mobile users, using the right keywords, and tracking your performance, you’ll be on the path to SEO success.
 
-Need help with SEO? Let’s connect and get your business ranking higher today!
+Need help with SEO? [See what I can do for your website](/services), or [tell me about your business](/services#contact).

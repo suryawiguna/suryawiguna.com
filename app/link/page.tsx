@@ -7,6 +7,9 @@ import { SITE_URL } from "content/site";
 export const metadata: Metadata = {
   title: linkSeo.title,
   description: linkSeo.description,
+  // Reachable from the nav, but only a list of links, so not worth indexing.
+  // Also left out of app/sitemap.ts.
+  robots: { index: false, follow: true },
   alternates: {
     canonical: `/link`,
   },

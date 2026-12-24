@@ -67,4 +67,6 @@ However, AI also brings challenges, including ethical concerns about AI-generate
 
 AI is fundamentally transforming SEO by making search results smarter and more user-focused. To succeed in this evolving landscape, businesses must embrace AI-powered tools while maintaining authentic, high-quality content. By staying ahead of AI-driven trends, you can optimize your website for better rankings and user engagement.
 
+Need a fast website with the SEO basics built in? [See what I do](/services).
+
 What are your thoughts on AI's impact on SEO? Let me know in the comment!

@@ -9,6 +9,7 @@ import { useId, useState } from "react";
 import { arrivedFrom } from "components/global/pageTrail";
 import { OFFERS, servicesPage } from "content/services";
 import { EMAIL } from "content/site";
+import { event as trackEvent } from "lib/ga";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -30,8 +31,9 @@ export function EnquiryForm({ source }: EnquiryFormProps) {
     setMessage("");
 
     const form = event.currentTarget;
+    const fields = Object.fromEntries(new FormData(form).entries());
     const data = {
-      ...Object.fromEntries(new FormData(form).entries()),
+      ...fields,
       // Not a field: which page sent them here, so the email can say.
       ref: source ?? arrivedFrom(),
     };
@@ -48,6 +50,16 @@ export function EnquiryForm({ source }: EnquiryFormProps) {
         setStatus("error");
         setMessage(body.error || "Something went wrong. Please try again.");
         return;
+      }
+
+      // GA4's recommended event for a new lead. No name, email or message:
+      // Google Analytics does not allow personal data. A filled honeypot also
+      // gets a 200, but nothing was sent, so it does not count.
+      if (!fields.company) {
+        trackEvent({
+          action: "generate_lead",
+          params: { project_type: fields.projectType || "Not specified" },
+        });
       }
 
       form.reset();

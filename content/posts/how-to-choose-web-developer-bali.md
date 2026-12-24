@@ -71,7 +71,7 @@ I specialize in:
 
 If you want, I can audit your current site and give a clear plan to improve performance and search rankings.
 
-Contact me to discuss your project.
+[See my services](/services), or [contact me](/services#contact) to discuss your project.
 
 ## Conclusion
 

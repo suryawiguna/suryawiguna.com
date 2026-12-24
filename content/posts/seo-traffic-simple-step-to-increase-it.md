@@ -65,4 +65,4 @@ To get backlinks, you can try:
 
 You can use free [Ahrefs Backlink Checker](https://ahrefs.com/backlink-checker) to see what your competitor has. 
 
-Those are simple steps you can try to increase your SEO traffic for your website, good luck!
+Those are simple steps you can try to increase your SEO traffic for your website, good luck! If you would rather have a site with the SEO basics built in, [see what I do](/services).
