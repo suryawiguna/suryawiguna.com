@@ -2,15 +2,15 @@ import "styles/v3-blog-post.css";
 
 import FullPost from "components/blog/fullPost";
 import JsonLd from "components/jsonLd";
+import { SITE_URL } from "content/site";
 import { getAllPosts, getImageSizes, getPost } from "lib/posts";
 import { MetadataProps } from "lib/helper";
+import { PERSON_ID, breadcrumbNode, personNode } from "lib/jsonLd";
 import { findRelatedPosts } from "lib/related";
 import { archivableTags } from "lib/tags";
 import { notFound } from "next/navigation";
 import type { Metadata, ResolvingMetadata } from "next";
 
-const SITE_URL = "https://suryawiguna.com";
-const PERSON_ID = `${SITE_URL}/#person`;
 const POST_URL = (slug: string) => `${SITE_URL}/blog/${slug}`;
 
 export async function generateMetadata(
@@ -99,34 +99,12 @@ export default async function Page({ params }) {
               author: { "@id": PERSON_ID },
               publisher: { "@id": PERSON_ID },
             },
-            {
-              "@type": "Person",
-              "@id": PERSON_ID,
-              name: "Surya Wiguna",
-              url: SITE_URL,
-              jobTitle: "Freelance Web Developer",
-              image:
-                "https://a.storyblok.com/f/169901/877x895/eed121f43d/me.jpeg",
-              sameAs: [
-                "https://www.linkedin.com/in/suryawigunaa/",
-                "https://www.behance.net/suryawiguna",
-                "https://dribbble.com/suryawigunaa",
-                "https://www.tiktok.com/@suryawigunaaaa",
-              ],
-            },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { name: "Home", item: SITE_URL },
-                { name: "Blog", item: `${SITE_URL}/blog` },
-                { name: post.title, item: POST_URL(params.slug) },
-              ].map((crumb, index) => ({
-                "@type": "ListItem",
-                position: index + 1,
-                name: crumb.name,
-                item: crumb.item,
-              })),
-            },
+            personNode(),
+            breadcrumbNode([
+              { name: "Home", item: SITE_URL },
+              { name: "Blog", item: `${SITE_URL}/blog` },
+              { name: post.title, item: POST_URL(params.slug) },
+            ]),
           ],
         }}
       />

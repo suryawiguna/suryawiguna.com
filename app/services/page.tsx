@@ -22,10 +22,10 @@ import { SITE_URL } from "content/site";
 import {
   AREA_SERVED,
   BUSINESS_ID,
-  PERSON_ID,
   WEBSITE_ID,
   breadcrumbNode,
   businessNode,
+  personNode,
 } from "lib/jsonLd";
 
 import type { Metadata } from "next";
@@ -50,7 +50,7 @@ function generateServicesJsonLd() {
       // Repeated from the home page on purpose: same @id, so consumers merge
       // the two into one business rather than seeing two.
       businessNode(),
-      // The same three offers the business node carries as an OfferCatalog,
+      // The same offers the business node carries as an OfferCatalog,
       // repeated here as first-class Service nodes so each one can be
       // addressed by @id and carry its own description.
       ...OFFERS.map((offer) => ({
@@ -75,7 +75,7 @@ function generateServicesJsonLd() {
         { name: "Home", item: SITE_URL },
         { name: "Services", item: PAGE_URL },
       ]),
-      { "@type": "Person", "@id": PERSON_ID, url: SITE_URL },
+      personNode(),
     ],
   };
 }
@@ -119,7 +119,7 @@ export default function Services() {
         </div>
       </header>
 
-      <Offers heading="What I build" offers={OFFERS} detailed />
+      <Offers heading="What I do" offers={OFFERS} detailed />
       <Sectors
         heading={SECTORS.title}
         intro={SECTORS.intro}

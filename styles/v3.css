@@ -748,7 +748,7 @@ a.m-project-link:hover .m-project-arrow {
 /* Services: offer cards (home) and offer blocks (/services) */
 .m-offer-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--space-8);
   list-style: none;
   margin: 0;

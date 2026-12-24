@@ -26,7 +26,7 @@ Basically, all we need to migrate the content is to setup the structure on Story
 3. Migrate the content using wordpress-importer plugin
 4. Try to fetch the content from the front-end, in this case I'm using Next.js
 
-If you interested to migrate to headless CMS for your own site, you can read the full detailed step by step for this migration on this [article.](https://www.smashingmagazine.com/2021/07/wordpress-headless-cms-storyblok/) Once all posts are migrated, when I want to publish a new post or edit any current post I will able to do all of that on the Storyblok dashboard that looks like this:
+If you interested to migrate to headless CMS for your own site, you can read the full detailed step by step for this migration on this [article.](https://www.smashingmagazine.com/2021/07/wordpress-headless-cms-storyblok/) Or I can [do the migration for you](/services#migration). Once all posts are migrated, when I want to publish a new post or edit any current post I will able to do all of that on the Storyblok dashboard that looks like this:
 
 ![](https://a.storyblok.com/f/169901/2880x1532/11d0b61b59/storyblok-dashboard.webp)
 

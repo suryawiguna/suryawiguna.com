@@ -60,4 +60,4 @@ AI can help you plan an effective content calendar by analyzing trends, predicti
 
 Using AI for SEO isn’t about replacing your efforts—it’s about enhancing them. When combined with a smart content strategy and consistent execution, AI can be your most powerful ally in the quest to **increase SEO traffic** and grow your online presence.
 
-If you’re looking to implement these strategies for your own business, or need help from a **website developer in Bali** who understands AI and SEO, [reach out to me today](mailto:hi@suryawiguna.com)!
+If you’re looking to implement these strategies for your own business, or need help from a [website developer in Bali](/services) who understands AI and SEO, [reach out to me today](mailto:hi@suryawiguna.com)!

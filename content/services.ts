@@ -6,7 +6,7 @@ import { AVATAR } from "content/site";
 export type Offer = {
   // Also the value submitted by the contact form's project-type select, and
   // the fragment the home page cards link to on /services.
-  slug: "marketing-site" | "shopify" | "migration";
+  slug: "marketing-site" | "shopify" | "migration" | "aeo";
   title: string;
   // Home page card: one short sentence.
   cardBlurb: string;
@@ -29,6 +29,9 @@ export type Faq = {
 // content/projects.ts exactly (including the macron in "Vāyu").
 export type CaseStudy = {
   projectTitle: string;
+  // Shown instead of the project's name. The image and live link are dropped
+  // too, since both give the client away.
+  anonymousTitle?: string;
   problem: string;
   built: string;
   result: string;
@@ -68,6 +71,16 @@ export const OFFERS = [
       "A modern rebuild for a slow, dated, or difficult-to-update site. I move the content, preserve URLs and redirects, and rebuild it without throwing away the search traffic you already earn.",
     ],
     serviceType: "Web Development",
+  },
+  {
+    slug: "aeo",
+    title: "AI search visibility (AEO)",
+    cardBlurb:
+      "Help ChatGPT, Google AI, and similar tools find, understand, and mention your business.",
+    detail: [
+      "Answer engine optimization (AEO) helps your business show up in AI answers like ChatGPT and Google AI. I check how you show up now, fix what is unclear or blocked on your site, add structured data, and tell you what to work on next. Nobody can promise a spot in an AI answer, but a clear site improves your chances.",
+    ],
+    serviceType: "Answer Engine Optimization",
   },
 ] satisfies Offer[];
 
@@ -124,22 +137,24 @@ export const CASE_STUDIES = {
   title: "A couple of examples",
   items: [
     {
-      projectTitle: "Tropical Entertainment Bali",
+      projectTitle: "Vāyu",
+      anonymousTitle: "Shopify store for a hair care brand",
       problem:
-        "A Bali school teaching dance, swimming, yoga and aqua fitness to children and adults needed one site that sends each visitor to the right class.",
+        "A new hair care brand needed an online store that felt like its own, not like a stock theme.",
       built:
-        "A WordPress site designed in Figma and built with Elementor, with a choose-your-interest entry point and dedicated dance and swim class pages.",
+        "A customised Shopify store, with a short menu and a home page that leads with the product.",
       result:
-        "Visitors pick dance, swimming or another programme from the home page and reach the team directly on WhatsApp.",
+        "Shoppers see the main benefits on the home page and can go to the product from the first screen.",
     },
     {
-      projectTitle: "One Line Solutions",
+      projectTitle: "Stryv - About us",
+      anonymousTitle: "Brand story page on Shopify",
       problem:
-        "Its many freight services were difficult for potential clients to navigate.",
+        "A brand had its design system ready in Figma and needed an About page on its Shopify store to match.",
       built:
-        "A WordPress site organised around individual service pages, with SEO included from the start.",
+        "A Shopify About page built in PageFly, following the Figma design system.",
       result:
-        "Clients can find and share the right service, while the team can update the site themselves.",
+        "The brand story sits inside the store in the brand's own style, and can be edited in a visual page builder.",
     },
   ] satisfies CaseStudy[],
 };
@@ -173,14 +188,14 @@ export const FAQS = {
 export const servicesSeo = {
   title: "Web Development Services in Bali | Surya Wiguna",
   description:
-    "Freelance web developer in Bali. Marketing sites, Shopify storefronts, and rebuilds for villas, cafes, wellness studios, and remote founders.",
+    "Freelance web developer in Bali. Marketing sites, Shopify stores, rebuilds, and AEO to help your business show up in AI answers like ChatGPT.",
   ogImage: AVATAR.src,
 };
 
 export const servicesPage = {
   h1: "Web developer in Bali for small businesses and founders",
   intro: [
-    "I build fast marketing sites and Shopify stores for businesses in Bali and founders working remotely, from strategy and design through launch.",
+    "I build fast marketing sites and Shopify stores for businesses in Bali and founders working remotely, from strategy and design through launch. I also help them show up in AI answers like ChatGPT and Google AI.",
   ],
   // The contact form at the foot of /services.
   contactHeading: "Tell me about your project",
@@ -206,7 +221,7 @@ export const CONTACT_HREF = "/services#contact";
 // is handled once here rather than by editing individual posts in Storyblok.
 export const blogCta = {
   heading: "Need a site building?",
-  body: "I am a freelance web developer in Bali, building marketing sites, Shopify stores, and rebuilds.",
+  body: "I am a freelance web developer in Bali, building marketing sites, Shopify stores, and rebuilds. I also help businesses show up in AI answers.",
   href: "/services",
   label: "See what I do",
 };

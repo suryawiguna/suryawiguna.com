@@ -83,7 +83,7 @@ export function businessNode() {
     sameAs: SOCIAL_PROFILES,
     address: ADDRESS,
     areaServed: AREA_SERVED,
-    // Built from OFFERS so the catalog describes the same three things the
+    // Built from OFFERS so the catalog describes the same things the
     // pages sell. It used to be a separate four-item list in content/site.ts,
     // which meant the copy and the schema described different businesses.
     hasOfferCatalog: {
