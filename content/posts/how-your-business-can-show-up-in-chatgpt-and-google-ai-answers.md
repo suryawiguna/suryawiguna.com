@@ -1,86 +1,85 @@
 ---
 title: "How your business can show up in ChatGPT and Google AI answers"
-excerpt: "People now ask AI which business to choose. Here's how to make your website clear enough for ChatGPT and Google to find it, understand it, and mention it."
-date: 2026-12-24T08:00:00.000Z
+excerpt: "People now ask AI which business to choose. Here's how to make your website easy for ChatGPT and Google to find, understand, and mention."
+date: 2026-12-24T04:00:00.000Z
 tags: ["AI", "SEO"]
 ---
 
-Think about the last time you needed a hotel, an accountant, or a good place for lunch. You may have searched on Google and compared a few links. Or you may have asked ChatGPT and read one short answer with three names in it.
+Think about the last time you needed a recommendation. Maybe you typed a few words into Google. Or maybe you asked ChatGPT something like "which accounting software is good for a small cafe?" and got a short list of names back.
 
-If your customers do the second one, you want your business to be one of those names.
+Your customers are doing the same. If your business isn't in that answer, they may never know you were an option.
 
-The work behind that is called **AEO**, short for answer engine optimization. It means making your business easy for AI tools to find, understand, and mention. Most of it is plain website work, and you can start today.
+Working on this has a name: **answer engine optimization**, or AEO. It means making your business easy for AI tools to find, understand, and mention. Most of it is plain website work, and you can start today.
 
 ## Why it matters
 
-A normal Google search gives people a page of links. An AI answer often gives them a short list, with the reasons already written out. Google does this too, with AI Overviews at the top of many searches.
+A normal search gives people a page of links to choose from. An AI answer does some of the choosing for them. It names a few options, explains why, and links to some of its sources.
 
-People also ask AI longer questions. Not "yoga studio Lisbon", but "Which yoga studio in Lisbon is good for beginners and has evening classes?"
+That changes two things:
 
-To be part of that answer, your business needs to be a clear match. If your website never says you teach beginners, AI has little reason to suggest you.
+- **There are fewer spots.** An answer might mention three businesses, not ten.
+- **Questions are more specific.** People don't just ask for "yoga studio". They ask for "a yoga studio for beginners with morning classes near the city center".
 
-SEO still matters here. Google's AI answers draw on its normal search results, so a page that Google can't find won't appear in them either. AEO builds on SEO.
+The second one is good news for small businesses. You don't need to be the biggest name. You need to be the clearest match.
+
+One honest note first: nobody can guarantee you a place in an AI answer. The same question can give different results on different days. What you can do is improve your chances.
 
 ## Make your facts clear
 
-Many home pages open with a line like "We create experiences that inspire." That doesn't tell a person or an AI what you sell.
+AI tools can only repeat what they can find. If your home page says "We create experiences that inspire", there is nothing useful to repeat.
 
-Your website should answer four questions in plain text:
+Compare it with this: "We're a family-run guesthouse in Lisbon with eight rooms, five minutes from the beach. Rooms start at €90 a night." Now there's something to work with.
 
-- **What do you do?** Name the service the way your customers would.
-- **Who is it for?** Families, small shops, first-time buyers, and so on.
-- **Where do you work?** Your city, the areas you cover, or "online, worldwide".
-- **What does it cost?** A price, a starting price, or a range. If every job is different, explain what changes the price.
+Your website should answer these in plain words:
 
-Here's the difference:
-
-- **Vague:** "Smart solutions for modern living."
-- **Clear:** "We clean homes and small offices in Leeds. Visits start at £60."
-
-Put these facts in normal text, not only inside an image or a PDF. Keep them the same on every page.
+- **What do you do?** Name the service or product the way customers say it.
+- **Who is it for?** Families, startups, restaurants, first-time buyers.
+- **Where do you work?** A city, a region, or worldwide.
+- **What does it cost?** A starting price or a range helps. If you can't share one, explain what the price depends on.
 
 ### Add an FAQ
 
-An FAQ works well because it has the same shape as an AI chat: a question, then an answer.
-
-Use the real questions customers send you by email, phone, or chat. Give the answer in the first sentence, then add detail if it's needed.
+An FAQ has the same shape as an AI chat: a question, then an answer. Use the real questions customers send you. Put the answer in the first sentence and the details after it.
 
 ## Help AI read your site
 
-Clear words only help if AI tools can reach them. This part is more technical, so you may want to pass it to your developer.
+Good content doesn't help if the tools can't reach it. You can send this part to your developer as a checklist.
 
-**1. Add structured data.** This is a small block of code that labels your facts: business name, address, opening hours, products. Google says you don't need any special code to appear in its AI answers, so don't expect magic from it. It still helps search engines understand your page. Just make sure it matches what visitors see.
+**Don't block the crawlers.** A small file called `robots.txt` tells bots what they may visit. To appear in ChatGPT's search answers, your site needs to allow OpenAI's search crawler, [OAI-SearchBot](https://developers.openai.com/api/docs/bots). It's separate from GPTBot, which is about training AI models, so you can block one and allow the other. Security tools can block bots too, so check those as well.
 
-**2. Keep pages fast and simple.** Slow pages lose visitors, and they are harder for crawlers to work through. Your main text should also be in the page from the start, because some crawlers can't see text that loads later. Clear headings help too, as I cover in [Quick Tips to Boost Your SEO with Better HTML Structure](/blog/quick-tips-to-boost-your-seo-with-better-html-structure).
+**Get the Google basics right.** Google says there are [no extra technical requirements](https://developers.google.com/search/docs/appearance/ai-features) for its AI answers. Your page needs to be indexed and able to appear in normal search results. So good SEO still does most of the work.
 
-**3. Don't block AI crawlers by accident.** Crawlers are the bots that read websites. A small file called `robots.txt` tells them what they may read. ChatGPT search uses one called `OAI-SearchBot`, and Google uses `Googlebot`. If you block the first, ChatGPT won't show your site in its search answers. Check your security and hosting settings as well, since some of them block bots too.
+**Put important facts in text.** A price list inside an image, or a menu that only exists as a PDF, is harder to read than words on a page.
 
-You can still say no to AI training. OpenAI uses a separate bot for that, called `GPTBot`. You can block it and stay in ChatGPT search.
+**Add structured data where it fits.** This is a bit of code that labels your business name, address, opening hours, and products. Google doesn't require it for AI answers, but it removes guesswork about who you are. Make sure it matches what visitors see.
+
+**Keep pages fast and well organized.** Clear headings and quick loading help people and crawlers alike. I wrote more about headings in [Quick Tips to Boost Your SEO with Better HTML Structure](/blog/quick-tips-to-boost-your-seo-with-better-html-structure).
 
 ## Get mentioned elsewhere
 
-AI tools don't only read your website. They can also use what other sites say about you, so it helps when those sites agree with yours.
+Your own website is you talking about yourself. AI tools can also draw on what the rest of the web says about you.
 
-- **Reviews:** Ask happy customers for an honest review on Google or on the main review site in your field. Details help, like what you did and where. Never buy fake ones.
-- **Listings:** Complete your Google Business Profile and the directories your industry uses. Keep your name, address, phone number, and hours the same everywhere.
-- **Articles:** Look for local news, trade blogs, partner websites, and "best of" lists. One useful mention on a trusted site is worth more than many on poor ones.
+- **Complete your listings.** Start with your Google Business Profile, then the directories that matter in your industry.
+- **Keep your details the same everywhere.** Two addresses or an old phone number make it harder to tell which one is right.
+- **Ask happy customers for reviews.** Specific ones help most. Never buy fake ones.
+- **Earn a few real mentions.** A local article, a partner's website, or a guest post all count.
 
 > **[Client example to add]** Who the client is, what we changed, and what AI tools said about them before and after.
 
 ## Check where you stand
 
-You can do a simple check in ten minutes. Open ChatGPT, turn on web search, and ask what a customer would ask:
+You can do this today in about ten minutes. Open ChatGPT with web search on, then Google, and ask the questions a customer would ask *before* they know your name:
 
-- "Can you recommend a [your business type] in [your city]?"
-- "Who is good at [your service] for [your type of customer]?"
+- "What's a good [your type of business] in [your area]?"
+- "Who can help me with [the problem you solve]?"
 - "What do you know about [your business name]?"
 
-Then try the same questions on Google. Write down who gets mentioned, which websites are linked, and whether the facts about you are right.
+Write down who gets mentioned, which websites are linked, and whether the facts about you are right. If a competitor shows up and you don't, open the linked pages. They often show what your site is missing.
 
-Answers change from day to day and from person to person, so don't judge by one try. Repeat the check every month and look for a pattern. If a competitor keeps showing up, look at the linked pages.
+Repeat it once a month with the same questions. One answer doesn't tell you much, but a pattern over a few months does.
 
 ## Need a hand?
 
-Nobody can promise you a place in an AI answer, so be careful with anyone who does. What you can do is make your business easy to find, easy to understand, and easy to trust.
+Showing up in AI answers isn't about tricking a machine. It's about being clear, easy to read, and talked about by other people. Those things help your human visitors too.
 
-If you'd rather not do it alone, I offer AEO as a service. I check how your business shows up now, fix what's unclear or blocked on your website, and tell you what to work on next. [Tell me about your business](/services#contact), and I'll reply with a plan and a price.
+If you'd rather not do it alone, I offer AEO as a service, wherever your business is based. I check how you show up now, fix what's unclear or blocked on your website, and tell you what to work on next. [Tell me about your business](/services#contact), and I'll reply with a plan and a price.
