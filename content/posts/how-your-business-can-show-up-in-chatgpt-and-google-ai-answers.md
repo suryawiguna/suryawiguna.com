@@ -3,6 +3,8 @@ title: "How your business can show up in ChatGPT and Google AI answers"
 excerpt: "People now ask AI which business to choose. Here's how to make your website easy for ChatGPT and Google to find, understand, and mention."
 date: 2026-12-24T04:00:00.000Z
 tags: ["AI", "SEO"]
+cover: "/blog/how-your-business-can-show-up-in-chatgpt-and-google-ai-answers/show-up-in-ai-answers.png"
+coverAlt: "A robot next to an AI chat that recommends three shops, with the first one highlighted"
 ---
 
 Think about the last time you needed a recommendation. Maybe you typed a few words into Google. Or maybe you asked ChatGPT something like "which accounting software is good for a small cafe?" and got a short list of names back.
@@ -63,8 +65,6 @@ Your own website is you talking about yourself. AI tools can also draw on what t
 - **Keep your details the same everywhere.** Two addresses or an old phone number make it harder to tell which one is right.
 - **Ask happy customers for reviews.** Specific ones help most. Never buy fake ones.
 - **Earn a few real mentions.** A local article, a partner's website, or a guest post all count.
-
-> **[Client example to add]** Who the client is, what we changed, and what AI tools said about them before and after.
 
 ## Check where you stand
 
