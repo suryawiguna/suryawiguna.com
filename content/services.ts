@@ -6,7 +6,7 @@ import { AVATAR } from "content/site";
 export type Offer = {
   // Also the value submitted by the contact form's project-type select, and
   // the fragment the home page cards link to on /services.
-  slug: "marketing-site" | "shopify" | "migration" | "aeo";
+  slug: "marketing-site" | "shopify" | "migration";
   title: string;
   // Home page card: one short sentence.
   cardBlurb: string;
@@ -71,16 +71,6 @@ export const OFFERS = [
       "A modern rebuild for a slow, dated, or difficult-to-update site. I move the content, preserve URLs and redirects, and rebuild it without throwing away the search traffic you already earn.",
     ],
     serviceType: "Web Development",
-  },
-  {
-    slug: "aeo",
-    title: "AI search visibility (AEO)",
-    cardBlurb:
-      "Help ChatGPT, Google AI, and similar tools find, understand, and mention your business.",
-    detail: [
-      "Answer engine optimization (AEO) helps your business show up in AI answers like ChatGPT and Google AI. I check how you show up now, fix what is unclear or blocked on your site, add structured data, and tell you what to work on next. Nobody can promise a spot in an AI answer, but a clear site improves your chances.",
-    ],
-    serviceType: "Answer Engine Optimization",
   },
 ] satisfies Offer[];
 
@@ -188,14 +178,14 @@ export const FAQS = {
 export const servicesSeo = {
   title: "Web Development Services in Bali | Surya Wiguna",
   description:
-    "Freelance web developer in Bali. Marketing sites, Shopify stores, rebuilds, and AEO to help your business show up in AI answers like ChatGPT.",
+    "Freelance web developer in Bali. Marketing sites, Shopify storefronts, and rebuilds for villas, cafes, wellness studios, and remote founders.",
   ogImage: AVATAR.src,
 };
 
 export const servicesPage = {
   h1: "Web developer in Bali for small businesses and founders",
   intro: [
-    "I build fast marketing sites and Shopify stores for businesses in Bali and founders working remotely, from strategy and design through launch. I also help them show up in AI answers like ChatGPT and Google AI.",
+    "I build fast marketing sites and Shopify stores for businesses in Bali and founders working remotely, from strategy and design through launch.",
   ],
   // The contact form at the foot of /services.
   contactHeading: "Tell me about your project",
@@ -221,7 +211,7 @@ export const CONTACT_HREF = "/services#contact";
 // is handled once here rather than by editing individual posts in Storyblok.
 export const blogCta = {
   heading: "Need a site building?",
-  body: "I am a freelance web developer in Bali, building marketing sites, Shopify stores, and rebuilds. I also help businesses show up in AI answers.",
+  body: "I am a freelance web developer in Bali, building marketing sites, Shopify stores, and rebuilds.",
   href: "/services",
   label: "See what I do",
 };

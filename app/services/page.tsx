@@ -119,7 +119,7 @@ export default function Services() {
         </div>
       </header>
 
-      <Offers heading="What I do" offers={OFFERS} detailed />
+      <Offers heading="What I build" offers={OFFERS} detailed />
       <Sectors
         heading={SECTORS.title}
         intro={SECTORS.intro}

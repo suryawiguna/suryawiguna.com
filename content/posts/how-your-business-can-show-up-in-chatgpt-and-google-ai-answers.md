@@ -78,8 +78,8 @@ Write down who gets mentioned, which websites are linked, and whether the facts 
 
 Repeat it once a month with the same questions. One answer doesn't tell you much, but a pattern over a few months does.
 
-## Need a hand?
+## Final thoughts
 
 Showing up in AI answers isn't about tricking a machine. It's about being clear, easy to read, and talked about by other people. Those things help your human visitors too.
 
-If you'd rather not do it alone, I offer [AEO as a service](/services#aeo), wherever your business is based. I check how you show up now, fix what's unclear or blocked on your website, and tell you what to work on next. [Tell me about your business](/services#contact), and I'll reply with a plan and a price.
+If you have a website project in mind, [see what I do](/services) or [tell me about it](/services#contact). I work with businesses in Bali and remotely.
